@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">MatchAll · Maximora-byte</title>
+  <title id="title">MatchAll · matchallcode</title>
   <desc id="desc">The original MatchAll geometric M and four-point star in periwinkle and ice cyan, with a white vector wordmark on an ink-dark background.</desc>
   <defs>
     <clipPath id="round"><rect width="1200" height="360" rx="24"/></clipPath>
@@ -10,7 +10,7 @@
     <path d="M0 223L190 360H0Z" fill="#A69BFF" opacity="0.045"/>
     <rect x="0.5" y="0.5" width="1199" height="359" rx="23.5" fill="none" stroke="#A69BFF" stroke-opacity="0.14"/>
     <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="18" font-weight="500" letter-spacing="3">
-      <text x="56" y="48" fill="#ADB4C7">MAXIMORA-BYTE / OPEN SOURCE</text>
+      <text x="56" y="48" fill="#ADB4C7">MATCHALLCODE / OPEN SOURCE</text>
       <text x="56" y="323" fill="#ADB4C7">LEARN. BUILD. SHARE.</text>
     </g>
     <path d="M56 290H1144" stroke="#F3F5FA" stroke-opacity="0.09"/>
