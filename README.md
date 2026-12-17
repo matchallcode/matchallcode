@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="MatchAll 紫青几何 M 与星芒标志 / MatchAll purple-and-cyan geometric M and star logo · Maximora-byte" width="100%" />
+  <img src="./assets/header.svg" alt="MatchAll 紫青几何 M 与星芒标志 / MatchAll purple-and-cyan geometric M and star logo · matchallcode" width="100%" />
 </p>
 
 <h1 align="center">你好，我是 MatchAll · Hi, I'm MatchAll</h1>
@@ -33,7 +33,7 @@ This is where I share my C/C++ learning, coursework, and open-source tools built
 <a id="projects"></a>
 ## ✦ 精选项目 / Selected Projects
 
-### 🚌 [SWU Go](https://github.com/Maximora-byte/swu-busmini)
+### 🚌 [SWU Go](https://github.com/matchallcode/swu-busmini)
 
 校园校车导航微信小程序，围绕线路、方向、站序与换乘查询展开。  
 A WeChat Mini Program for campus shuttle navigation, covering routes, directions, stop sequences, and transfers.
@@ -42,7 +42,7 @@ A WeChat Mini Program for campus shuttle navigation, covering routes, directions
 线路与站点坐标仍在核验，当前展示不代表实时车辆信息。  
 Route and stop coordinates are still being verified. The current display does not represent real-time vehicle information.
 
-### 🛠️ [SWU Checkin](https://github.com/Maximora-byte/swu-checkin)
+### 🛠️ [SWU Checkin](https://github.com/matchallcode/swu-checkin)
 
 独立维护的非官方校园工具，包含 Python CLI、桌面端与 Android 客户端。  
 An independently maintained, unofficial campus tool with a Python CLI, desktop client, and Android client.
@@ -51,14 +51,14 @@ An independently maintained, unofficial campus tool with a Python CLI, desktop c
 源自 [Sorynthia/swu-checkin](https://github.com/Sorynthia/swu-checkin)，保留上游署名与 MIT 许可证。使用范围与各平台状态见项目文档。  
 Based on [Sorynthia/swu-checkin](https://github.com/Sorynthia/swu-checkin), with upstream attribution and the MIT license preserved. See the project documentation for intended use and the status of each platform.
 
-### 🧩 [ICPC Practice](https://github.com/Maximora-byte/icpctest)
+### 🧩 [ICPC Practice](https://github.com/matchallcode/swu-computerscience/tree/main/icpc)
 
 C++ 基础练习与 ICPC 学习记录，按知识点整理题目、思路和易错点。  
 C++ fundamentals and ICPC learning notes, with problems, approaches, and common pitfalls organized by topic.
 
 **C++17 · 基础练习 / Fundamentals · 学习记录 / Learning notes**
 
-### 📚 [SWU Homework](https://github.com/Maximora-byte/swu-homework)
+### 📚 [SWU Homework](https://github.com/matchallcode/swu-computerscience/tree/main/coursework)
 
 C/C++ 课程练习与学习交流，按课程和主题整理，方便阅读、讨论与勘误。  
 C/C++ coursework and study discussions, organized by course and topic for easy reading, discussion, and corrections.
